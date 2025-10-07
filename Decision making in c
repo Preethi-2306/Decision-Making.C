@@ -1,0 +1,117 @@
+//1. IF IN C
+#include<stdio.h>
+int main(){
+    int n;
+    printf("Enter a number to check:");
+    scanf("%d",&n);
+    if(n%2==0){
+        printf("Number %d is even\n",n);
+    }
+    return 0;
+}
+
+//2.  IF ELSE 
+#include <stdio.h>
+
+int main() {
+    int hour;
+    printf("Enter the hour"); // 24-hour format
+    scanf("%d",&hour);
+
+    if (hour < 12) {
+        printf("Morning\n");
+    } else {
+        printf("Afternoon\n");
+    }
+
+    return 0;
+}
+
+//3. NESTED-IF ELSE
+#include <stdio.h>
+
+int main() {
+    int raining, cold;
+    printf("Is it raining? Enter 1 for Yes, 0 for No: ");
+    scanf("%d", &raining);
+
+    printf("Is it cold? Enter 1 for Yes, 0 for No: ");
+    scanf("%d", &cold);
+
+    // Nested if-else logic
+    if (raining) {
+        if (cold)
+            printf("Wear jacket and raincoat\n");
+        else
+            printf("Wear raincoat\n");
+    } else {
+        printf("Wear normal clothes\n");
+    }
+
+    return 0;
+}
+5.
+//4. IF-ELSE IF LADDER
+//Only one block executes in the ladder, even if multiple conditions could be true.
+//Order matters: the first true condition stops the rest.
+#include <stdio.h>
+
+int main() {
+    int hour = 19;
+
+    if (hour >= 6 && hour < 10)
+        printf("Breakfast time\n");
+    else if (hour >= 10 && hour < 14)
+        printf("Lunch time\n");
+    else if (hour >= 14 && hour < 18)
+        printf("Snack time\n");
+    else if (hour >= 18 && hour <= 21)
+        printf("Dinner time\n");
+    else
+        printf("Night time\n");
+
+    return 0;
+}
+
+// 5. SWITCH STATEMENT
+// The switch expression should evaluate to either integer or character. It cannot evaluate any other data type.
+#include <stdio.h>
+
+int main() {
+    int day_number;
+    printf("Enter a number (1-7) to see the corresponding day: ");
+        if (scanf("%d", &day_number) != 1) {
+        printf("Invalid input. Please enter a number.\n");
+        return 1;
+    }
+
+    switch (day_number) {
+        case 1:
+            printf("Day %d is Monday.\n", day_number);
+            break; // Exit the switch after this case is executed
+        case 2:
+            printf("Day %d is Tuesday.\n", day_number);
+            break;
+        case 3:
+            printf("Day %d is Wednesday.\n", day_number);
+            break;
+        case 4:
+            printf("Day %d is Thursday.\n", day_number);
+            break;
+        case 5:
+            printf("Day %d is Friday.\n", day_number);
+            break;
+        case 6:
+            printf("Day %d is Saturday.\n", day_number);
+            break;
+        case 7:
+            printf("Day %d is Sunday.\n", day_number);
+            break;
+        default: // Executed if day_number doesn't match any of the 'case' values
+            printf("Error: %d is not a valid day number (must be 1-7).\n", day_number);
+    }
+
+    return 0;
+}
+
+
