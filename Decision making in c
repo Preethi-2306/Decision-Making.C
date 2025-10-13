@@ -27,7 +27,8 @@ int main() {
     return 0;
 }
 
-//3. NESTED-IF ELSE
+//3. NESTED-IF ELSE:- It means if inside another ifand only when the outer if is true it will check the inner if,
+//and when the outer if is false it will go back to the outer else, and also u can write as many if's u want in the inner if but should have seprate else for each
 #include <stdio.h>
 
 int main() {
@@ -79,8 +80,7 @@ int main() {
     return 0;
 }
 
-//4. IF-ELSE IF LADDER
-//Only one block executes in the ladder, even if multiple conditions could be true i.e 
+//4. IF-ELSE IF LADDER:-Only one block executes in the ladder, even if multiple conditions could be true i.e 
 //when the condition is met it executes that particuclar block, it skips the rest of the conditions
 //Order matters: the first true condition stops the rest.
 #include <stdio.h>
@@ -138,8 +138,6 @@ int main() {
         
         int main() {
             int var = 2;
-            
-            // switch case without break
             switch (var) {
             case 1:
                 printf("Case 1 is executed.\n");
@@ -152,12 +150,12 @@ int main() {
             }
             return 0;
         }
+        OUTPUT :- it will printing all the statements, from the number u give in var(3)here from 3 so, output will be Case 3 is executed & Case 4is executed
 
-                    // NESTED SWITCH STATEMENT: nested switch statements should be avoided as it makes the program 
-                   //more complex and less readable.
+                    // NESTED SWITCH STATEMENT: nested switch statements should be avoided as it makes the program more complex and less readable.
                     #include <stdio.h>
                     int main() {
-                        int outerChoice = 1;
+                        int outerChoice = 2;
                         int innerChoice = 2;
                     
                         // Outer switch to choose the category
@@ -199,10 +197,11 @@ int main() {
                         }
                         return 0;
                     }
+                    OUTPUT :- Category 2 selected
+                              Option 2 selected under Category 2
 
 
-//6. CONDITIONAL OPERATOR
-//The conditional (ternary) operator is a quick way to write an if-else in one line.
+//6. CONDITIONAL OPERATOR:- The conditional (ternary) operator is a quick way to write an if-else in one line.
 //Format: condition ? value_if_true : value_if_false
 #include <stdio.h>
 int main() {
@@ -232,39 +231,43 @@ int main() {
         }
         return 0;
     }
-//B)continue: skips current loop iteration
-#include <stdio.h>
-int main() {
-    for(int i=1; i<=5; i++) {
-        if(i == 3)
-            continue;  // skip this iteration
-        printf("%d ", i);
-    }
-    return 0;
-}
-//C)goto: jumps anywhere
-#include <stdio.h>
-int main() {
-    int i = 1;
-    goto skip;  // goto jumps directly  to label skip
-    printf("This will be skipped\n");
 
-skip:
-    printf("This is printed\n");
-    return 0;
-}
-//D)return: exits function
-#include <stdio.h>
+            //B)continue: skips current loop iteration
+            #include <stdio.h>
+            int main() {
+                for(int i=1; i<=5; i++) {
+                    if(i == 3)
+                        continue;  // skip this iteration
+                    printf("%d ", i);
+                }
+                return 0;
+            }
 
-int add(int a, int b) {
-    return a + b;  // retun ends the function and optionally gives a value 
-}
+                    //C)goto: jumps anywhere
+                    #include <stdio.h>
+                    int main() {
+                        int i = 1;
+                        goto skip;  // goto jumps directly  to label skip
+                        printf("This will be skipped\n");
+                    
+                    skip:
+                        printf("This is printed\n");
+                        return 0;
+                    } 
+                    OUTPUT :- This is printed
 
-int main() {
-    int sum = add(5, 3);
-    printf("Sum = %d", sum);
-    return 0;
-}
+                                //D)return: exits function
+                                #include <stdio.h>
+                                
+                                int add(int a, int b) {
+                                    return a + b;  // retun ends the function and optionally gives a value 
+                                }
+                                
+                                int main() {
+                                    int sum = add(5, 3);
+                                    printf("Sum = %d", sum);
+                                    return 0;
+                                }
 
 
 
